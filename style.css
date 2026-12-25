@@ -96,11 +96,12 @@ html {
   scroll-padding-top: 80px;
 }
 .profile-photo {
-  width: 140px;
-  height: 140px;
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
 }nav {
     background-color: #0f172a;
     padding: 15px;
